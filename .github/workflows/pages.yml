@@ -1,5 +1,5 @@
 # Publikacja strony na GitHub Pages przy każdym pushu.
-# Na stronę trafiają tylko pliki strony (bez folderu design/, README itp.).
+# Na stronę trafiają tylko pliki strony (bez README itp.).
 name: Deploy to GitHub Pages
 
 on:
